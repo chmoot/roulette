@@ -1,0 +1,5 @@
+((nil . ( (projectile-project-compilation-cmd . "mvn clean compile")
+          (projectile-project-run-cmd . "mvn test")
+          (projectile-project-test-cmd . "mvn test" )
+         )
+      ))
