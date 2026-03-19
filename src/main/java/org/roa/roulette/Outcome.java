@@ -29,6 +29,11 @@ public class Outcome implements Comparable<Outcome>{
         return String.format("%s (%d:1)", name, odds);           
     }
     
+    
+    public String repr() {
+        return String.format("Outcome (%s, %d)", name, odds);
+    }
+    
     @Override
     public int hashCode() {
         final int prime = 31;
